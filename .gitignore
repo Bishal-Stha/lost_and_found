@@ -1,0 +1,15 @@
+# Secrets & local credentials
+.env
+.env.*
+config.php
+
+# User-uploaded files (item photos, receipts, IDs)
+uploads/*
+!uploads/.gitkeep
+
+# Logs & OS/editor clutter
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
