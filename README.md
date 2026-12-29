@@ -22,6 +22,6 @@ A web-based Lost and Found Management System built for the **5th Semester BSc. C
 4. Open `http://localhost/lost_and_found` in your browser.
 
 ## Team
-- **Bishal Shrestha** (`@Bishal-Stha`)
-- **Sandip Gautam** (`@SandipGtm`)
-- **Alish Chapagain** (`@alishchapagain`)
+- **[Bishal Shrestha](https://github.com/Bishal-Stha)** - Team Leader, Handles Database, Backend and Deployment
+- **[Sandip Gautam](https://github.com/SandipGtm)** - Front End & Tester, Handles Overall UI and Responsiveness
+- **[Alish Chapagain](https://github.com/alishchapagain)**  - Front End, Handles the client side of the project.
